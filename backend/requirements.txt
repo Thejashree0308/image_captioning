@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+Pillow
+torch
+torchvision
+transformers
+accelerate
+python-multipart

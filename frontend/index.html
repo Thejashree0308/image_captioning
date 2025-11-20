@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Automatic Image Captioning</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Automatic Image Captioning</h1>
+        <p>Upload an image and let the model describe it for you.</p>
+      </header>
+
+      <main>
+        <section class="upload-section">
+          <label for="image-input" class="upload-label">Select an image</label>
+          <input type="file" id="image-input" accept="image/*" />
+        </section>
+
+        <section class="preview-section" id="preview-section" hidden>
+          <h2>Preview</h2>
+          <img id="image-preview" alt="Selected preview" />
+        </section>
+
+        <section class="action-section">
+          <button id="caption-button" disabled>Generate Caption</button>
+          <div id="status" class="status"></div>
+        </section>
+
+        <section class="result-section" id="result-section" hidden>
+          <h2>Generated Caption</h2>
+          <p id="caption-text"></p>
+        </section>
+      </main>
+
+      <footer>
+        <small>Built with FastAPI and a pretrained vision-language model.</small>
+      </footer>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
